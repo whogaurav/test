@@ -1,0 +1,8 @@
+{
+  "name": "test",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "start": "node src/index.ts"
+  }
+}
